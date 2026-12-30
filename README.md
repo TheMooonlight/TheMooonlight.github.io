@@ -2,7 +2,7 @@ import asyncio
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 
-BOT_TOKEN = "ВАШ_ТОКЕН_ОТ_BOTFATHER"
+BOT_TOKEN = "9179052140:AAE4UwZwX3tOS1y8sqfYr_ca853tJcp2SVU"
 
 bot = Bot(token=BOT_TOKEN)
 dp  = Dispatcher()
